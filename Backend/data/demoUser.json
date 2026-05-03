@@ -1,0 +1,20 @@
+{
+  "Users": [
+    {
+      "name": "Tanishq",
+      "email": "tanishqgupta013@gmail.com",
+      "password": "tanishqgupta013"
+    },
+    {
+      "userId": 910539,
+      "email": "tani",
+      "password": "starkey013@gmail.com"
+    },
+    {
+      "userId": 227228,
+      "name": "paarth",
+      "email": "paarthchaudhari@gmail.com",
+      "password": "reddedjoker"
+    }
+  ]
+}

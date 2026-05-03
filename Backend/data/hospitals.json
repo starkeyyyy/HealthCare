@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "AIIMS Delhi",
+    "description": "Premiere public medical research university and hospital.",
+    "location": {
+      "latitude": 28.5672,
+      "longitude": 77.2100
+    },
+    "address": "Ansari Nagar, New Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Fortis Hospital",
+    "description": "Multi-specialty tertiary care hospital with advanced tech.",
+    "location": {
+      "latitude": 28.5323,
+      "longitude": 77.2105
+    },
+    "address": "Okhla, New Delhi"
+  },
+  {
+    "id": 3,
+    "name": "Max Super Speciality",
+    "description": "Offers advanced treatment for heart, oncology and more.",
+    "location": {
+      "latitude": 28.5276,
+      "longitude": 77.2215
+    },
+    "address": "Saket, New Delhi"
+  }
+]

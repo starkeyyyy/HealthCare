@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sameer Gupta",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 98100 12345",
+    "location": {
+      "latitude": 28.6139,
+      "longitude": 77.2090
+    },
+    "address": "Connaught Place, New Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Dr. RPS Makkar",
+    "specialty": "General Physician",
+    "professionNumber": "+91 11 2250 1747",
+    "location": {
+      "latitude": 28.6366,
+      "longitude": 77.2842
+    },
+    "address": "Makkar Multispeciality Hospital, Priyadarshini Vihar, Delhi"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Surya Aggarwal",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 2244 6688",
+    "location": {
+      "latitude": 28.6412,
+      "longitude": 77.2915
+    },
+    "address": "34 Heart Care, Main Vikas Marg, Preet Vihar, Delhi"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Ankit Tyagi",
+    "specialty": "General Physician",
+    "professionNumber": "+91 99111 56789",
+    "location": {
+      "latitude": 28.6297,
+      "longitude": 77.2985
+    },
+    "address": "Stethohope Clinic, Madhu Vihar, Patparganj, Delhi"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Manoj Kumar",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4303 3333",
+    "location": {
+      "latitude": 28.6212,
+      "longitude": 77.3012
+    },
+    "address": "Max Super Speciality Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Sunny Sehgal",
+    "specialty": "General Physician",
+    "professionNumber": "+91 98110 22334",
+    "location": {
+      "latitude": 28.6300,
+      "longitude": 77.2770
+    },
+    "address": "People's Health Care, Laxmi Nagar, Delhi"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Piyush Jain",
+    "specialty": "Pediatrician",
+    "professionNumber": "+91 75040 01122",
+    "location": {
+      "latitude": 28.6510,
+      "longitude": 77.2810
+    },
+    "address": "Genesis Neurogen, Krishna Nagar, East Delhi"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Gaurav Nakra",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 11 4225 1234",
+    "location": {
+      "latitude": 28.6480,
+      "longitude": 77.2950
+    },
+    "address": "Centre For Skin, Karkardooma, Delhi"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Varun Gupta",
+    "specialty": "ENT Specialist",
+    "professionNumber": "+91 88004 47429",
+    "location": {
+      "latitude": 28.6550,
+      "longitude": 77.3020
+    },
+    "address": "Indus Health, Ram Vihar, East Delhi"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Sushil Sharma",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 2271 2345",
+    "location": {
+      "latitude": 28.6150,
+      "longitude": 77.2990
+    },
+    "address": "Total Orthopaedic Solutions, Mayur Vihar Ph-II, Delhi"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Nirmala Lahoti",
+    "specialty": "General Physician",
+    "professionNumber": "+91 11 2244 1122",
+    "location": {
+      "latitude": 28.6410,
+      "longitude": 77.2900
+    },
+    "address": "Delhi Multi Speciality Clinic, Preet Vihar, Delhi"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Vipin Aggarwal",
+    "specialty": "General Physician",
+    "professionNumber": "+91 98188 77665",
+    "location": {
+      "latitude": 28.6315,
+      "longitude": 77.2785
+    },
+    "address": "Medilite Healthcare, Laxmi Nagar, Delhi"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Nitish Rai",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4303 3000",
+    "location": {
+      "latitude": 28.6210,
+      "longitude": 77.3010
+    },
+    "address": "Max Super Speciality Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Chayan Vermani",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4303 3111",
+    "location": {
+      "latitude": 28.6215,
+      "longitude": 77.3015
+    },
+    "address": "Max Super Speciality Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 15,
+    "name": "Dr. Rohit Goel",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98100 98100",
+    "location": {
+      "latitude": 28.6710,
+      "longitude": 77.2950
+    },
+    "address": "DTC Skin Clinic, Shahdara, Delhi"
+  },
+  {
+    "id": 16,
+    "name": "Dr. Vivek Kumar Pathak",
+    "specialty": "ENT Specialist",
+    "professionNumber": "+91 99112 23344",
+    "location": {
+      "latitude": 28.6400,
+      "longitude": 77.2800
+    },
+    "address": "Pathak ENT Clinic, Preet Vihar, Delhi"
+  },
+  {
+    "id": 17,
+    "name": "Dr. Inder Ahuja",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 2215 4433",
+    "location": {
+      "latitude": 28.6500,
+      "longitude": 77.3100
+    },
+    "address": "Swasthik Medical Centre, Anand Vihar, Delhi"
+  },
+  {
+    "id": 18,
+    "name": "Dr. Apurv Mehra",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 4303 3222",
+    "location": {
+      "latitude": 28.6220,
+      "longitude": 77.3010
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 19,
+    "name": "Dr. Ashok Grover",
+    "specialty": "General Physician",
+    "professionNumber": "+91 11 2252 5544",
+    "location": {
+      "latitude": 28.6430,
+      "longitude": 77.2920
+    },
+    "address": "LSC Savita Bhawan, Preet Vihar, Delhi"
+  },
+  {
+    "id": 20,
+    "name": "Dr. Jyoti Jain",
+    "specialty": "General Physician",
+    "professionNumber": "+91 98111 55667",
+    "location": {
+      "latitude": 28.6050,
+      "longitude": 77.2900
+    },
+    "address": "Mayur Vihar Ph-I, Delhi"
+  },
+  {
+    "id": 21,
+    "name": "Dr. Vinod Singh Kushwaha",
+    "specialty": "General Physician",
+    "professionNumber": "+91 99100 11223",
+    "location": {
+      "latitude": 28.6320,
+      "longitude": 77.2790
+    },
+    "address": "Dr Singh Clinic, Laxmi Nagar, Delhi"
+  },
+  {
+    "id": 22,
+    "name": "Dr. Samreen Haque",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 99100 55443",
+    "location": {
+      "latitude": 28.6750,
+      "longitude": 77.3200
+    },
+    "address": "Skin & Vision Centre, Dilshad Garden, Delhi"
+  },
+  {
+    "id": 23,
+    "name": "Dr. Sudheer Sharma",
+    "specialty": "ENT Specialist",
+    "professionNumber": "+91 98111 22331",
+    "location": {
+      "latitude": 28.6600,
+      "longitude": 77.3000
+    },
+    "address": "Sharma Nursing Home, Yamuna Vihar, Delhi"
+  },
+  {
+    "id": 24,
+    "name": "Dr. Sandesh Gupta",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98110 44556",
+    "location": {
+      "latitude": 28.6450,
+      "longitude": 77.2850
+    },
+    "address": "Skin N Laser Centre, Krishna Nagar, Delhi"
+  },
+  {
+    "id": 25,
+    "name": "Dr. Himanshu Gupta",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98100 66778",
+    "location": {
+      "latitude": 28.6455,
+      "longitude": 77.2855
+    },
+    "address": "Skin N Laser Centre, Krishna Nagar, Delhi"
+  },
+  {
+    "id": 26,
+    "name": "Dr. Deepak Arora",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 4303 3444",
+    "location": {
+      "latitude": 28.6218,
+      "longitude": 77.3012
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 27,
+    "name": "Dr. Amit Chugh",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 4303 3555",
+    "location": {
+      "latitude": 28.6219,
+      "longitude": 77.3013
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 28,
+    "name": "Dr. Rajeev Jain",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 98100 44332",
+    "location": {
+      "latitude": 28.6400,
+      "longitude": 77.2950
+    },
+    "address": "Jain Ortho Clinic, Karkardooma, Delhi"
+  },
+  {
+    "id": 29,
+    "name": "Dr. Anupam Kumar Ranjan",
+    "specialty": "General Physician",
+    "professionNumber": "+91 99111 00998",
+    "location": {
+      "latitude": 28.6310,
+      "longitude": 77.2780
+    },
+    "address": "Medilite Healthcare, Laxmi Nagar, Delhi"
+  },
+  {
+    "id": 30,
+    "name": "Dr. Ashwani Malhotra",
+    "specialty": "General Physician",
+    "professionNumber": "+91 11 2215 1122",
+    "location": {
+      "latitude": 28.6505,
+      "longitude": 77.3105
+    },
+    "address": "Swasthik Medical Centre, Anand Vihar, Delhi"
+  },
+  {
+    "id": 31,
+    "name": "Dr. Smita Priyadarshni",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98111 88776",
+    "location": {
+      "latitude": 28.6760,
+      "longitude": 77.3210
+    },
+    "address": "Priyadarshni Skin Clinic, Dilshad Garden, Delhi"
+  },
+  {
+    "id": 32,
+    "name": "Dr. Prince Nigam",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 99110 55667",
+    "location": {
+      "latitude": 28.6700,
+      "longitude": 77.2900
+    },
+    "address": "Gupta Nursing Home, Shahdara, Delhi"
+  },
+  {
+    "id": 33,
+    "name": "Dr. Gaurav Govil",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 4303 3666",
+    "location": {
+      "latitude": 28.6222,
+      "longitude": 77.3016
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 34,
+    "name": "Dr. L. Tomar",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 4303 3777",
+    "location": {
+      "latitude": 28.6223,
+      "longitude": 77.3017
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 35,
+    "name": "Dr. Javaid Tahir",
+    "specialty": "General Physician",
+    "professionNumber": "+91 98110 55441",
+    "location": {
+      "latitude": 28.6305,
+      "longitude": 77.2775
+    },
+    "address": "Laxmi Nagar, Delhi"
+  },
+  {
+    "id": 36,
+    "name": "Dr. Sangeeta Sachdeva",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1004",
+    "location": {
+      "latitude": 28.6350,
+      "longitude": 77.1850
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 37,
+    "name": "Dr. Ashwani Mehta",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1531",
+    "location": {
+      "latitude": 28.6355,
+      "longitude": 77.1855
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 38,
+    "name": "Dr. Arun Mohanty",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1532",
+    "location": {
+      "latitude": 28.6356,
+      "longitude": 77.1856
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 39,
+    "name": "Dr. Aman Makhija",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1733",
+    "location": {
+      "latitude": 28.6357,
+      "longitude": 77.1857
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 40,
+    "name": "Dr. J.P.S. Sawhney",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1725",
+    "location": {
+      "latitude": 28.6358,
+      "longitude": 77.1858
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 41,
+    "name": "Dr. Bachan Singh Barthwal",
+    "specialty": "Surgeon",
+    "professionNumber": "+91 11 4303 3888",
+    "location": {
+      "latitude": 28.6210,
+      "longitude": 77.3000
+    },
+    "address": "Max Hospital, Patparganj, Delhi"
+  },
+  {
+    "id": 42,
+    "name": "Dr. Saransh Khandelwal",
+    "specialty": "Orthopedic",
+    "professionNumber": "+91 11 2244 5566",
+    "location": {
+      "latitude": 28.6520,
+      "longitude": 77.2820
+    },
+    "address": "Khandelwal Hospital, Krishna Nagar, Delhi"
+  },
+  {
+    "id": 43,
+    "name": "Dr. Manu Agarwal",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 99111 22330",
+    "location": {
+      "latitude": 28.6550,
+      "longitude": 77.3050
+    },
+    "address": "Salt Skin Studio, Anand Vihar, Delhi"
+  },
+  {
+    "id": 44,
+    "name": "Dr. Deepti Shrivastava",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 11 4303 3999",
+    "location": {
+      "latitude": 28.6485,
+      "longitude": 77.2955
+    },
+    "address": "Skin Hair & You, Karkardooma, Delhi"
+  },
+  {
+    "id": 45,
+    "name": "Dr. A.K. Chatterjee",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98111 00445",
+    "location": {
+      "latitude": 28.6705,
+      "longitude": 77.2955
+    },
+    "address": "Skin Care Center, Shahdara, Delhi"
+  },
+  {
+    "id": 46,
+    "name": "Dr. M. Lal",
+    "specialty": "Dermatologist",
+    "professionNumber": "+91 98111 00446",
+    "location": {
+      "latitude": 28.6100,
+      "longitude": 77.2980
+    },
+    "address": "Virmani Hospital, Mayur Vihar Phase 2, Delhi"
+  },
+  {
+    "id": 47,
+    "name": "Dr. Rajat Mohan",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1724",
+    "location": {
+      "latitude": 28.6359,
+      "longitude": 77.1859
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 48,
+    "name": "Dr. R.R. Mantri",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1725",
+    "location": {
+      "latitude": 28.6360,
+      "longitude": 77.1860
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 49,
+    "name": "Dr. Rajneesh Jain",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1729",
+    "location": {
+      "latitude": 28.6361,
+      "longitude": 77.1861
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  },
+  {
+    "id": 50,
+    "name": "Dr. Rajiv Passey",
+    "specialty": "Cardiologist",
+    "professionNumber": "+91 11 4225 1731",
+    "location": {
+      "latitude": 28.6362,
+      "longitude": 77.1862
+    },
+    "address": "Sir Ganga Ram Hospital, New Delhi"
+  }
+]
